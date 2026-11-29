@@ -1,0 +1,12 @@
+{
+  "audit/original_file_sha256.json": "fe281b24dac8f9db51108dcba8d36c2ba8a28e4d80e077abf92c51c2873f48e1",
+  "audit/original_receipts.json": "b0090bb60403a42bf90130d8cab606c520af2947892ae8c8831c6c4f8af169af",
+  "data/clic_jpeg_coefficients.json": "8e83ad95e1907dc4dcafa8fd5a4fb2d0c7bdb1ed12b98e60f0d1c33c7d195f62",
+  "data/clic_jpeg_perimeter_boundary.json": "9b56eb3ee2e2a2f54a04645030cee1980ce44aff18334dc659d05c110712daae",
+  "data/clic_jpeg_replication.json": "5312c13d6ed28c316aa41bd18bd09eab193b7e9031d530d3b13fa33f6bd4fbce",
+  "data/ugc_jpeg_confirmation.json": "00ae6f1337bfcbdab81b5642727c8f34beb76b9cb26bf72022d566d39827b6e7",
+  "design/clic_jpeg_coefficients.json": "9991f11092dba780b638f5256e9f479239568ea31f550de0b39c8138aee1ad57",
+  "design/clic_jpeg_perimeter_boundary.json": "2e8018b7f25482505080875967aabfc6044d196d611cd55b547ab6189eda9a5a",
+  "design/clic_jpeg_replication.json": "3c3b034a0a8af0dc961b6c35d4bda7258026030f697117767e29f65866fb81a7",
+  "design/ugc_jpeg_confirmation.json": "56496fb0806a9761b4efa71c483457664e15f2b3eb3e0da43940e5631e2c4486"
+}

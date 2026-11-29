@@ -1,0 +1,4 @@
+* text=auto
+audit/*.json -text
+data/*.json -text
+design/*.json -text
