@@ -62,6 +62,23 @@ The three JSON outputs use the frozen arm names `jpeg_perimeter` (interval),
 The estimator is independent of SR predictions. Each output records a candidate
 action, a gated action, and the decision reason.
 
+## Additional experiments
+
+The supplementary reproduction archive covers natural local motion with controlled
+4x Q40 JPEG inputs and known injected shifts, two controlled DIV2K wide-band
+deformation experiments, the CLIC rejection-rule diagnostic, and the
+retrospective, prospective, and controlled crop-external tests.
+
+1. [Download the complete reproduction archive](https://github.com/hoseamuyi-bit/jpeg-reference-alignment-sr/releases/download/natural-motion-reproduction-v1/JPEG_Reference_Alignment_TCSVT_natural_motion_reproduction.zip).
+2. Extract it and run the commands in the included README. The [verification
+   scripts and instructions](natural_motion/) are also available in this
+   repository.
+
+The CPU verification uses the archived scores, actions, and geometry records.
+It recomputes the experiment outcomes and regenerates Tables S10-S16.
+Pixel-level replay requires the original media and upstream model and metric
+weights.
+
 ## Frozen records and audit scope
 
 - `design/` gives the locked trial settings, endpoints and acceptance rules.
